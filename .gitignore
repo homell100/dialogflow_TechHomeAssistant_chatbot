@@ -1,0 +1,24 @@
+# Secrets — nunca subir al repositorio
+.env
+credentials.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ChromaDB — se genera localmente al ejecutar ingesta.py
+chromadb_storage/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

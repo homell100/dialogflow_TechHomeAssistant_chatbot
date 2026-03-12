@@ -1,0 +1,37 @@
+{
+  "id": "c2832d7a-3809-4946-8336-995cd837e061",
+  "name": "despedida",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": true,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Hasta luego! Ha sido un placer ayudarte. Si tienes mas dudas sobre tus electrodomesticos, no dudes en volver. Que tengas un buen dia!",
+            "Adios! Espero haberte ayudado. Recuerda que estoy aqui siempre que necesites soporte. Hasta pronto!",
+            "Hasta pronto! Si necesitas algo mas, ya sabes donde encontrarme. Cuidate!"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

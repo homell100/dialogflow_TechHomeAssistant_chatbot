@@ -1,0 +1,68 @@
+{
+  "id": "72d11e98-1ed5-455a-83ab-3db251524e09",
+  "name": "garantia.consultar - numero.serie",
+  "auto": true,
+  "contexts": [
+    "garantia-followup"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "garantia-followup",
+          "lifespan": 2,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "67da44db-f350-4684-9150-649d781b4147",
+          "name": "numero_serie",
+          "required": true,
+          "dataType": "@numero-serie",
+          "value": "$numero_serie",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Gracias, verificando el estado de la garantia para el numero de serie $numero_serie..."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

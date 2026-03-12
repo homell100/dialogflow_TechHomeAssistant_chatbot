@@ -1,0 +1,9 @@
+{
+  "id": "c2832d7a-3809-4946-8336-995cd837e071",
+  "name": "numero-serie",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": true,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

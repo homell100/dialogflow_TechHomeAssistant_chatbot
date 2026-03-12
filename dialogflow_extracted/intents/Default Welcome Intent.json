@@ -1,0 +1,53 @@
+{
+  "id": "d2a8f637-8628-45ff-a1ee-356a725b65f2",
+  "name": "Default Welcome Intent",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Hola! Soy TechHome, tu asistente de soporte para electrodomesticos. Puedo ayudarte a resolver averias, consultar caracteristicas o gestionar tu garantia. En que puedo ayudarte?",
+            "Bienvenido a TechHome! Estoy aqui para ayudarte con tus electrodomesticos. Que necesitas?"
+          ],
+          "condition": ""
+        },
+        {
+          "type": "2",
+          "title": "En que puedo ayudarte?",
+          "replies": [
+            "Tengo una averia",
+            "Ver caracteristicas",
+            "Garantia",
+            "Devolucion"
+          ],
+          "textToSpeech": "",
+          "lang": "es",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [
+    {
+      "name": "WELCOME"
+    }
+  ],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

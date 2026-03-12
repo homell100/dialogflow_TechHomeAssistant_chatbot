@@ -1,0 +1,46 @@
+[
+  {
+    "value": "producto dañado",
+    "synonyms": [
+      "producto dañado",
+      "llegó roto",
+      "llegó golpeado",
+      "tiene golpes",
+      "llegó dañada",
+      "llegó dañado"
+    ]
+  },
+  {
+    "value": "no funciona",
+    "synonyms": [
+      "no funciona",
+      "está averiado",
+      "no arranca",
+      "defectuoso"
+    ]
+  },
+  {
+    "value": "no es lo esperado",
+    "synonyms": [
+      "no es lo esperado",
+      "no es lo que pedí",
+      "no corresponde al pedido"
+    ]
+  },
+  {
+    "value": "cambio de opinión",
+    "synonyms": [
+      "cambio de opinión",
+      "ya no lo necesito",
+      "me arrepentí"
+    ]
+  },
+  {
+    "value": "error en pedido",
+    "synonyms": [
+      "error en pedido",
+      "pedido incorrecto",
+      "me enviaron otro modelo"
+    ]
+  }
+]

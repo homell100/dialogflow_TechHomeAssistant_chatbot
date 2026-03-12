@@ -1,0 +1,132 @@
+[
+  {
+    "id": "c80ee434-a73b-4bba-98ae-ae44617fd070",
+    "data": [
+      {
+        "text": "Otra questión",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "44bc5da8-a23c-4003-aeff-55e452fceaf5",
+    "data": [
+      {
+        "text": "Otra pregunta",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "f2e6fa1e-c276-48e6-8c6f-3061419ecc1b",
+    "data": [
+      {
+        "text": "Quiero hablar de otra cosa",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e054",
+    "data": [
+      {
+        "text": "quiero preguntar otra cosa",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e055",
+    "data": [
+      {
+        "text": "cambiar de tema",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e056",
+    "data": [
+      {
+        "text": "olvida lo anterior",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e057",
+    "data": [
+      {
+        "text": "dejalo, tengo otra pregunta",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e058",
+    "data": [
+      {
+        "text": "menu principal",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e059",
+    "data": [
+      {
+        "text": "empezar de nuevo",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e060",
+    "data": [
+      {
+        "text": "volver al inicio",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

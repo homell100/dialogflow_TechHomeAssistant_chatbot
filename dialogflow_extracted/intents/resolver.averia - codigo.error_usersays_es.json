@@ -1,0 +1,109 @@
+[
+  {
+    "id": "f8804614-7ce8-42df-aed8-8973cd8b6a17",
+    "data": [
+      {
+        "text": "aparece el código ",
+        "userDefined": false
+      },
+      {
+        "text": "E3",
+        "meta": "@codigo-error",
+        "alias": "codigo_error",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "9a6269ba-a9b2-48a1-ba47-d2654a6eb443",
+    "data": [
+      {
+        "text": "sale el error ",
+        "userDefined": false
+      },
+      {
+        "text": "F5",
+        "meta": "@codigo-error",
+        "alias": "codigo_error",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "c8e7e858-853c-4028-9f8d-40814ff6251c",
+    "data": [
+      {
+        "text": "el código es ",
+        "userDefined": false
+      },
+      {
+        "text": "E1",
+        "meta": "@codigo-error",
+        "alias": "codigo_error",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "9c3b9e00-679c-4a24-a534-c8499e138599",
+    "data": [
+      {
+        "text": "me aparece ",
+        "userDefined": false
+      },
+      {
+        "text": "F1",
+        "meta": "@codigo-error",
+        "alias": "codigo_error",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "0f6c062c-a746-4a70-af80-48ffb119aae1",
+    "data": [
+      {
+        "text": "el error que sale es ",
+        "userDefined": false
+      },
+      {
+        "text": "E7",
+        "meta": "@codigo-error",
+        "alias": "codigo_error",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "fcbec4c3-c8b0-419a-9d7b-2c6c9285c01c",
+    "data": [
+      {
+        "text": "no aparece ningún código, solo hace ruido",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "dba7d614-8996-475e-9b17-01905129f52d",
+    "data": [
+      {
+        "text": "el piloto rojo parpadea",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

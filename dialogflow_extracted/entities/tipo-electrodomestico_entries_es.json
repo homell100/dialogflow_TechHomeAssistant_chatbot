@@ -1,0 +1,75 @@
+[
+  {
+    "value": "lavadora",
+    "synonyms": [
+      "lavadora",
+      "lavarropas",
+      "lavadoras"
+    ]
+  },
+  {
+    "value": "frigorifico",
+    "synonyms": [
+      "frigorifico",
+      "frigorífico",
+      "nevera",
+      "refrigerador"
+    ]
+  },
+  {
+    "value": "lavavajillas",
+    "synonyms": [
+      "lavavajillas",
+      "lavaplatos"
+    ]
+  },
+  {
+    "value": "horno",
+    "synonyms": [
+      "horno",
+      "horno eléctrico"
+    ]
+  },
+  {
+    "value": "microondas",
+    "synonyms": [
+      "microondas"
+    ]
+  },
+  {
+    "value": "secadora",
+    "synonyms": [
+      "secadora"
+    ]
+  },
+  {
+    "value": "aire acondicionado",
+    "synonyms": [
+      "aire acondicionado",
+      "aire",
+      "split"
+    ]
+  },
+  {
+    "value": "aspiradora",
+    "synonyms": [
+      "aspiradora",
+      "robot aspirador"
+    ]
+  },
+  {
+    "value": "televisor",
+    "synonyms": [
+      "televisor",
+      "tele",
+      "tv"
+    ]
+  },
+  {
+    "value": "cafetera",
+    "synonyms": [
+      "cafetera",
+      "máquina de café"
+    ]
+  }
+]

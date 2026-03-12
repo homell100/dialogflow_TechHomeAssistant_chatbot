@@ -1,0 +1,32 @@
+{
+  "description": "TechHome Assistant - Asistente de soporte para electrodomesticos del hogar",
+  "language": "es",
+  "shortDescription": "Asistente conversacional por voz para soporte tecnico y garantias",
+  "examples": "",
+  "linkToDocs": "",
+  "displayName": "TechHomeAsistente",
+  "disableInteractionLogs": false,
+  "disableStackdriverLogs": false,
+  "defaultTimezone": "Europe/Madrid",
+  "webhook": {
+    "url": "https://dialogistic-billable-madaline.ngrok-free.dev/webhook",
+    "username": "",
+    "headers": {},
+    "available": true,
+    "useForDomains": false,
+    "cloudFunctionsEnabled": false,
+    "cloudFunctionsInitialized": false
+  },
+  "isPrivate": true,
+  "mlMinConfidence": 0.3,
+  "supportedLanguages": [],
+  "enableOnePlatformApi": true,
+  "onePlatformApiVersion": "v2",
+  "secondaryKey": "e5a4989a0efd4ce3af65e6d7334a6c96",
+  "analyzeQueryTextSentiment": false,
+  "enabledKnowledgeBaseNames": [],
+  "knowledgeServiceConfidenceAdjustment": -0.4,
+  "dialogBuilderMode": false,
+  "baseActionPackagesUrl": "",
+  "enableSpellCorrection": false
+}

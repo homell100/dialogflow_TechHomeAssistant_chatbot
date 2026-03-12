@@ -1,0 +1,67 @@
+[
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e062",
+    "data": [
+      {
+        "text": "adios",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e063",
+    "data": [
+      {
+        "text": "hasta luego",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e064",
+    "data": [
+      {
+        "text": "hasta pronto",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e065",
+    "data": [
+      {
+        "text": "gracias, ya no necesito nada mas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  },
+  {
+    "id": "c2832d7a-3809-4946-8336-995cd837e066",
+    "data": [
+      {
+        "text": "muchas gracias, hasta otra",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "es",
+    "updated": 0
+  }
+]

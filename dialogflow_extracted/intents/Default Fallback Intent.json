@@ -1,0 +1,50 @@
+{
+  "id": "ef75e015-7e38-4df1-81cc-6426325e55df",
+  "name": "Default Fallback Intent",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Lo siento, no he entendido bien. Puedo ayudarte con averias, caracteristicas, garantias o devoluciones. Puedes reformular tu pregunta?",
+            "No he podido entenderte del todo. Podrias decirlo de otra manera?",
+            "Mmm, no estoy seguro de haber entendido. Dame mas detalles sobre lo que necesitas."
+          ],
+          "condition": ""
+        },
+        {
+          "type": "2",
+          "title": "Quizas puedo ayudarte:",
+          "replies": [
+            "Tengo una averia",
+            "Ver producto",
+            "Mi garantia",
+            "Menu principal"
+          ],
+          "textToSpeech": "",
+          "lang": "es",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": true,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

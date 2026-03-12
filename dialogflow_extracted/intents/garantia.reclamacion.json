@@ -1,0 +1,90 @@
+{
+  "id": "a2c84e49-65e7-47e8-bbb9-d3716ea0aafa",
+  "name": "garantia.reclamacion",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "garantia.reclamacion",
+      "affectedContexts": [
+        {
+          "name": "garantia-reclamacion-followup",
+          "lifespan": 5,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "a2daa658-29f6-4f36-948e-5e11b3505fd9",
+          "name": "numero_serie",
+          "required": true,
+          "dataType": "@numero-serie",
+          "value": "$numero_serie",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Cuál es el número de serie del electrodoméstico? Lo encontrarás en la etiqueta trasera."
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "3a4fec84-3b02-4aa0-9b0e-b6ca77b4e3db",
+          "name": "descripcion_problema",
+          "required": true,
+          "dataType": "@sys.any",
+          "value": "$descripcion_problema",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "Describe brevemente el problema que tiene el electrodoméstico."
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Voy a registrar tu reclamacion de garantia. Necesito algunos datos para procesarla correctamente."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": true,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

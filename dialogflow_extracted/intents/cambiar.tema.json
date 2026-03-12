@@ -1,0 +1,49 @@
+{
+  "id": "c2832d7a-3809-4946-8336-995cd837e053",
+  "name": "cambiar.tema",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": true,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "No hay problema, dejamos esto aparcado. En que puedo ayudarte ahora?",
+            "Claro, cambiamos de tema. Que necesitas ahora?"
+          ],
+          "condition": ""
+        },
+        {
+          "type": "2",
+          "title": "Que quieres hacer?",
+          "replies": [
+            "Resolver averia",
+            "Ver producto",
+            "Garantia",
+            "Devolucion"
+          ],
+          "textToSpeech": "",
+          "lang": "es",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

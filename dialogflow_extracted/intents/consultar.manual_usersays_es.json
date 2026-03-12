@@ -1,0 +1,144 @@
+[
+  {
+    "id": "f5aa0d78-a20f-4f38-966f-d41765849a61",
+    "data": [
+      {
+        "text": "cómo configuro el programa ",
+        "userDefined": false
+      },
+      {
+        "text": "Algodón intensivo",
+        "meta": "@sys.any",
+        "alias": "funcion",
+        "userDefined": true
+      },
+      {
+        "text": " de la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "ee4f7fe2-386f-4606-83de-2f628c051b33",
+    "data": [
+      {
+        "text": "cómo activo el ",
+        "userDefined": false
+      },
+      {
+        "text": "Modo Vacaciones",
+        "meta": "@sys.any",
+        "alias": "funcion",
+        "userDefined": true
+      },
+      {
+        "text": " del ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "f17c95dd-d61d-4006-b386-439a75a310cc",
+    "data": [
+      {
+        "text": "cómo limpio el filtro de la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "2ad43838-2c7c-480d-af02-d2065cc4146c",
+    "data": [
+      {
+        "text": "cómo funciona el ",
+        "userDefined": false
+      },
+      {
+        "text": "No Frost",
+        "meta": "@sys.any",
+        "alias": "funcion",
+        "userDefined": true
+      },
+      {
+        "text": " del ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "447a19a2-6df0-424c-bdb3-c0dc0e0dc919",
+    "data": [
+      {
+        "text": "instrucciones para el programa ",
+        "userDefined": false
+      },
+      {
+        "text": "Eco 40-60",
+        "meta": "@sys.any",
+        "alias": "funcion",
+        "userDefined": true
+      },
+      {
+        "text": " de la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "2324ca55-33dc-47cc-8813-dbfb5c37b130",
+    "data": [
+      {
+        "text": "cómo hacer la descalcificación de la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

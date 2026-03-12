@@ -1,0 +1,79 @@
+[
+  {
+    "id": "c59f99e0-b0c6-4fa9-a288-f4be2eca3029",
+    "data": [
+      {
+        "text": "quiero reclamar la garantía, mi número de serie es ",
+        "userDefined": false
+      },
+      {
+        "text": "LF-483921-2024",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "2b2293d1-ea47-41c4-a42b-c05dccf062f1",
+    "data": [
+      {
+        "text": "mi frigorifico serie ",
+        "userDefined": false
+      },
+      {
+        "text": "NF-219847-2024",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      },
+      {
+        "text": " ha fallado y está en garantía",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "6de7a996-9575-4604-a5cb-648785aaac84",
+    "data": [
+      {
+        "text": "iniciar proceso de garantía para ",
+        "userDefined": false
+      },
+      {
+        "text": "LF-156732-2023",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "7e854743-19d2-4d0c-af4f-ba68ef1640e8",
+    "data": [
+      {
+        "text": "necesito reclamar la garantía de mi lavadora",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "db082071-132f-4a6e-81ae-517ea2b8e193",
+    "data": [
+      {
+        "text": "mi producto falló y está en garantía",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

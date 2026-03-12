@@ -1,0 +1,81 @@
+{
+  "id": "736cf5be-19fe-4a2a-ae50-0feb27fe626c",
+  "name": "garantia.consultar",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "garantia.consultar",
+      "affectedContexts": [
+        {
+          "name": "garantia-followup",
+          "lifespan": 3,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "85958837-911f-487e-8122-bda59506528c",
+          "name": "tipo_producto",
+          "required": true,
+          "dataType": "@tipo-electrodomestico",
+          "value": "$tipo_producto",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Qué electrodoméstico quieres consultar?"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "4f735756-4373-4f15-b1da-148b9dba4520",
+          "name": "numero_serie",
+          "required": true,
+          "dataType": "@numero-serie",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Cuál es el número de serie? Lo encontrarás en la parte trasera del electrodoméstico."
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": [],
+          "value": "$numero_serie"
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Puedo ayudarte con tu garantia. Para verificar el estado, necesito tu numero de serie. Lo tienes a mano? Suele estar en la parte trasera del electrodomestico.",
+            "Voy a consultar tu garantia. Tienes el numero de serie de tu electrodomestico?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

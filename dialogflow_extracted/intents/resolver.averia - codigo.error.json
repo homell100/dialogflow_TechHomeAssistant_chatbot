@@ -1,0 +1,63 @@
+{
+  "id": "c8e011c5-3ff3-45cc-853f-579b333fd018",
+  "name": "resolver.averia - codigo.error",
+  "auto": true,
+  "contexts": [
+    "resolver-averia-followup"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "resolver-averia-followup",
+          "lifespan": 3,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "5aaad0f2-54bc-4310-9d22-8176caf0d098",
+          "name": "codigo_error",
+          "required": true,
+          "dataType": "@codigo-error",
+          "value": "$codigo_error",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Perfecto, voy a buscar informacion sobre el codigo de error $codigo_error. Un momento..."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

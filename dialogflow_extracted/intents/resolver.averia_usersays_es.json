@@ -1,0 +1,181 @@
+[
+  {
+    "id": "e9dafb8d-06e9-468a-97a1-eeb1782ee066",
+    "data": [
+      {
+        "text": "mi ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " no ",
+        "userDefined": false
+      },
+      {
+        "text": "no enciende",
+        "meta": "@sintoma-averia",
+        "alias": "sintoma",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "fb8b6bf2-4530-46ab-8911-60a05cd5eec6",
+    "data": [
+      {
+        "text": "el ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " ",
+        "userDefined": false
+      },
+      {
+        "text": "no enfría suficientemente",
+        "meta": "@sintoma-averia",
+        "alias": "sintoma",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "db5ec1fd-8d41-4f36-ade9-d8e353312ed2",
+    "data": [
+      {
+        "text": "la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " tiene ",
+        "userDefined": false
+      },
+      {
+        "text": "ruido excesivo",
+        "meta": "@sintoma-averia",
+        "alias": "sintoma",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "66c2f47b-2429-4bcf-8c5a-1dcccfe75493",
+    "data": [
+      {
+        "text": "el ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " tiene ",
+        "userDefined": false
+      },
+      {
+        "text": "escarcha en el congelador",
+        "meta": "@sintoma-averia",
+        "alias": "sintoma",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "63758ac0-cf13-4472-8572-9f554c327ed8",
+    "data": [
+      {
+        "text": "mi ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " ",
+        "userDefined": false
+      },
+      {
+        "text": "no desagua",
+        "meta": "@sintoma-averia",
+        "alias": "sintoma",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "4f963d33-61d3-4fc5-a3c6-ef0457bb558f",
+    "data": [
+      {
+        "text": "la puerta de la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " ",
+        "userDefined": false
+      },
+      {
+        "text": "la puerta no abre",
+        "meta": "@sintoma-averia",
+        "alias": "sintoma",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "72bc3f18-8336-4f7c-afff-e0c3d1672e0c",
+    "data": [
+      {
+        "text": "tengo un problema con la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

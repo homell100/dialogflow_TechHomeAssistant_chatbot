@@ -1,0 +1,53 @@
+[
+  {
+    "id": "dd14a2f6-c8e1-4636-b199-1f845d23cc25",
+    "data": [
+      {
+        "text": "mi número de serie es ",
+        "userDefined": false
+      },
+      {
+        "text": "LF-483921-2024",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "c0b4e102-9f87-4fc9-8e9b-9709e9dc8edb",
+    "data": [
+      {
+        "text": "el número es ",
+        "userDefined": false
+      },
+      {
+        "text": "NF-219847-2024",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "be62143e-74be-4a61-803f-fcdd6279cf5e",
+    "data": [
+      {
+        "text": "el serial es ",
+        "userDefined": false
+      },
+      {
+        "text": "LF-156732-2023",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

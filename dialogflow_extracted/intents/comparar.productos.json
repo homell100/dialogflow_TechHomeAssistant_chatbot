@@ -1,0 +1,90 @@
+{
+  "id": "6596d66e-e70b-499c-8b67-ef9972d91cb3",
+  "name": "comparar.productos",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "comparar.productos",
+      "affectedContexts": [
+        {
+          "name": "comparar-productos-followup",
+          "lifespan": 3,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "e703260d-679b-4d85-9614-5e93d260af41",
+          "name": "producto1",
+          "required": true,
+          "dataType": "@modelo-producto",
+          "value": "$producto1",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Cuál es el primer modelo que quieres comparar? Por ejemplo: TH-LF900X"
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "3c7b36e2-6871-4d2a-a45e-301e45efda24",
+          "name": "producto2",
+          "required": true,
+          "dataType": "@modelo-producto",
+          "value": "$producto2",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Y el segundo modelo? Por ejemplo: TH-LF750X"
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Voy a comparar $producto1 con $producto2. Buscando informacion..."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

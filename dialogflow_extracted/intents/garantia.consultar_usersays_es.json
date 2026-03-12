@@ -1,0 +1,124 @@
+[
+  {
+    "id": "143ab486-cf7c-44e0-95d3-3bbd3b148bcc",
+    "data": [
+      {
+        "text": "quiero consultar la garantía de mi ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "26b830d3-499d-4d50-bb50-3276a330a953",
+    "data": [
+      {
+        "text": "quiero consultar la garantía de mi ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "f66c1d2b-e0ee-4285-b21c-35a5d3777650",
+    "data": [
+      {
+        "text": "cuánto tiempo de garantía tiene la ",
+        "userDefined": false
+      },
+      {
+        "text": "lavadora",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " modelo ",
+        "userDefined": false
+      },
+      {
+        "text": "TH-LF900X",
+        "meta": "@modelo-producto",
+        "alias": "modelo",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "4516c958-a616-46ac-ba71-c1e91f3252a0",
+    "data": [
+      {
+        "text": "está en garantía mi ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      },
+      {
+        "text": " con número de serie ",
+        "userDefined": false
+      },
+      {
+        "text": "NF-219847-2024",
+        "meta": "@numero-serie",
+        "alias": "numero_serie",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "74ed2468-64cf-451e-82f3-9afe18842842",
+    "data": [
+      {
+        "text": "qué cubre la garantía del ",
+        "userDefined": false
+      },
+      {
+        "text": "lavavajillas",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "8f135362-bd6c-49e4-9714-be0f2dcf6fc3",
+    "data": [
+      {
+        "text": "información sobre garantía del ",
+        "userDefined": false
+      },
+      {
+        "text": "frigorifico",
+        "meta": "@tipo-electrodomestico",
+        "alias": "tipo_producto",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

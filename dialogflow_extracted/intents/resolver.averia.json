@@ -1,0 +1,90 @@
+{
+  "id": "ec87a826-c122-47c1-a6b4-d39f4e382a4d",
+  "name": "resolver.averia",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "resolver.averia",
+      "affectedContexts": [
+        {
+          "name": "resolver-averia-followup",
+          "lifespan": 5,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "3182f188-9481-4555-8774-fd7ede3f7930",
+          "name": "tipo_producto",
+          "required": true,
+          "dataType": "@tipo-electrodomestico",
+          "value": "$tipo_producto",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Con qué electrodoméstico tienes problemas?"
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "a7abc3ed-6796-493e-9db5-13596d279c55",
+          "name": "sintoma",
+          "required": true,
+          "dataType": "@sintoma-averia",
+          "value": "$sintoma",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Qué síntomas observas? Por ejemplo: no enciende, hace ruido, pierde agua,..."
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Entendido, tu $tipo_producto tiene el problema: $sintoma. Estoy buscando soluciones en nuestros manuales..."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

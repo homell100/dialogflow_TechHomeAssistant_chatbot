@@ -1,0 +1,92 @@
+[
+  {
+    "id": "d37d5d96-4c4b-4b38-aa69-a9232985a14c",
+    "data": [
+      {
+        "text": "quiero devolver la lavadora porque ",
+        "userDefined": false
+      },
+      {
+        "text": "llegó dañada",
+        "meta": "@motivo-devolucion",
+        "alias": "motivo",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "af7dee10-69a8-48e7-aa26-6196694578e7",
+    "data": [
+      {
+        "text": "quiero hacer una devolución, el frigorifico ",
+        "userDefined": false
+      },
+      {
+        "text": "no funciona",
+        "meta": "@motivo-devolucion",
+        "alias": "motivo",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "4567f082-7283-4627-9392-e5ad6685bdfd",
+    "data": [
+      {
+        "text": "solicitar devolución por ",
+        "userDefined": false
+      },
+      {
+        "text": "producto dañado",
+        "meta": "@motivo-devolucion",
+        "alias": "motivo",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "fbacffbd-df1b-4c9f-b324-f0fd0b517449",
+    "data": [
+      {
+        "text": "quiero devolver mi compra, ",
+        "userDefined": false
+      },
+      {
+        "text": "no es lo que pedí",
+        "meta": "@motivo-devolucion",
+        "alias": "motivo",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "051aea79-2c34-41eb-b469-c4d1b1aefdb5",
+    "data": [
+      {
+        "text": "cómo puedo devolver mi lavavajillas",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  },
+  {
+    "id": "3e5c9403-feba-4ec3-aa3f-7dfb9306a162",
+    "data": [
+      {
+        "text": "política de devoluciones",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0
+  }
+]

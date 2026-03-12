@@ -1,0 +1,84 @@
+[
+  {
+    "value": "no enciende",
+    "synonyms": [
+      "no enciende",
+      "no arranca",
+      "no funciona",
+      "no se enciende"
+    ]
+  },
+  {
+    "value": "no desagua",
+    "synonyms": [
+      "no desagua",
+      "no drena",
+      "no vacía el agua",
+      "no saca el agua"
+    ]
+  },
+  {
+    "value": "ruido excesivo",
+    "synonyms": [
+      "ruido excesivo",
+      "hace ruido",
+      "vibración excesiva",
+      "vibra mucho",
+      "hace mucho ruido"
+    ]
+  },
+  {
+    "value": "no enfría suficientemente",
+    "synonyms": [
+      "no enfría suficientemente",
+      "no enfria",
+      "no enfría",
+      "no congela",
+      "enfría poco"
+    ]
+  },
+  {
+    "value": "escarcha en el congelador",
+    "synonyms": [
+      "escarcha en el congelador",
+      "hielo acumulado",
+      "formación de hielo",
+      "hielo en el congelador"
+    ]
+  },
+  {
+    "value": "la puerta no abre",
+    "synonyms": [
+      "la puerta no abre",
+      "la puerta no cierra",
+      "puerta bloqueada",
+      "puerta atascada"
+    ]
+  },
+  {
+    "value": "mal olor",
+    "synonyms": [
+      "mal olor",
+      "olor extraño",
+      "olor a quemado",
+      "huele mal"
+    ]
+  },
+  {
+    "value": "pérdida de agua",
+    "synonyms": [
+      "pérdida de agua",
+      "gotea",
+      "pierde agua",
+      "hay agua en el suelo"
+    ]
+  },
+  {
+    "value": "pantalla no funciona",
+    "synonyms": [
+      "pantalla no funciona",
+      "pantalla apagada",
+      "display no funciona"
+    ]
+  }
+]

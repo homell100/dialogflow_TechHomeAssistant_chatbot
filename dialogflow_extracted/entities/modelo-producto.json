@@ -1,0 +1,9 @@
+{
+  "id": "c2832d7a-3809-4946-8336-995cd837e073",
+  "name": "modelo-producto",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": true,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

@@ -1,0 +1,80 @@
+{
+  "id": "691668d0-141a-456e-aa1b-9418d1dcc3b7",
+  "name": "devolucion.solicitar",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "devolucion.solicitar",
+      "affectedContexts": [
+        {
+          "name": "devolucion-followup",
+          "lifespan": 5,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "f2c06180-9b60-453c-bec9-64d30d1ba887",
+          "name": "motivo",
+          "required": true,
+          "dataType": "@motivo-devolucion",
+          "value": "$motivo",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "es",
+              "value": "¿Cuál es el motivo de la devolución? Por ejemplo: producto dañado, no funciona, no es lo esperado..."
+            }
+          ],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "57790fbd-6e32-4970-89cd-3d4c714f1326",
+          "name": "fecha_compra",
+          "required": false,
+          "dataType": "@sys.date",
+          "value": "$fecha_compra",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Entendido, voy a gestionar tu solicitud de devolucion. Las devoluciones se aceptan dentro de los primeros 30 dias desde la compra. Cual es el motivo de la devolucion?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

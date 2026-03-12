@@ -1,0 +1,75 @@
+{
+  "id": "ff64a974-b279-4532-b2c3-95c793dd8bdc",
+  "name": "consultar.caracteristicas",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "consultar.caracteristicas",
+      "affectedContexts": [
+        {
+          "name": "consultar-caracteristicas-followup",
+          "lifespan": 3,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "4da12e3a-63d4-425f-a8ab-d9a14978583f",
+          "name": "tipo_producto",
+          "required": true,
+          "dataType": "@tipo-electrodomestico",
+          "value": "$tipo_producto",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "2728c52c-6d8a-4f88-9be0-d2b5fbd65ec3",
+          "name": "modelo",
+          "required": false,
+          "dataType": "@modelo-producto",
+          "value": "$modelo",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Voy a buscar las caracteristicas de tu $tipo_producto. Dame un momento..."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": "9ff9e562-447a-4dae-aea7-2cab6714f434",
+  "name": "consultar.manual",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "consultar.manual",
+      "affectedContexts": [
+        {
+          "name": "consultar-manual-followup",
+          "lifespan": 3,
+          "parameters": {}
+        }
+      ],
+      "parameters": [
+        {
+          "id": "6596d66e-e70b-499c-8b67-ef9972d91cb2",
+          "name": "tipo_producto",
+          "required": true,
+          "dataType": "@tipo-electrodomestico",
+          "value": "$tipo_producto",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [
+            {
+              "text": {},
+              "lang": "es"
+            }
+          ],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "c2832d7a-3809-4946-8336-995cd837e052",
+          "name": "funcion",
+          "required": false,
+          "dataType": "@sys.any",
+          "value": "$funcion",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": [
+            "Consultando el manual de tu $tipo_producto para encontrar informacion sobre $funcion..."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}
